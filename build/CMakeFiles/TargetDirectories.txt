@@ -1,0 +1,3 @@
+/home/necorupt/projects/miniBrowser/build/CMakeFiles/FltkApp.dir
+/home/necorupt/projects/miniBrowser/build/CMakeFiles/edit_cache.dir
+/home/necorupt/projects/miniBrowser/build/CMakeFiles/rebuild_cache.dir

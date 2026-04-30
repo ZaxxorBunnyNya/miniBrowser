@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/necorupt/projects/miniBrowser/build",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -I/usr/lib/fltk -I/usr/include -g -o CMakeFiles/FltkApp.dir/main.cpp.o -c /home/necorupt/projects/miniBrowser/main.cpp",
+  "file": "/home/necorupt/projects/miniBrowser/main.cpp",
+  "output": "CMakeFiles/FltkApp.dir/main.cpp.o"
+}
+]
